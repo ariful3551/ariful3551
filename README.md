@@ -2,7 +2,7 @@
 
 ### Python & Data Analysis Learner | Aspiring LLM Engineer
 
-I'm building practical skills in Python, SQL, and Data Analysis through hands-on projects. I enjoy solving problems, exploring data, and developing a strong foundation in programming and database systems.
+I'm building practical skills in Python, SQL, and Data Analysis through hands-on projects. I enjoy solving problems, exploring data, and developing a strong foundation in programming, database systems, and machine learning.
 
 ## 🎯 Focus Areas
 
@@ -18,7 +18,8 @@ I'm building practical skills in Python, SQL, and Data Analysis through hands-on
 
 ## 🛠️ Technologies & Tools
 
-- **Data Analysis:** NumPy, Pandas, Matplotlib
+- **Data Analysis:** NumPy, Pandas
+- **Data Visualization:** Matplotlib, Seaborn
 - **Database:** MySQL
 - **Development Tools:** Git, GitHub, VS Code
 
@@ -35,14 +36,24 @@ Analyzed Diwali sales data to explore customer purchasing patterns, product perf
 [View Repository](https://github.com/ariful3551/diwali_sales_analysis)
 
 ### 📊 E-commerce Orders Analysis
-**Status:** In Progress
+**Status:** Completed
 
-Analyzing e-commerce sales data to identify patterns, evaluate performance, and generate actionable business insights.
+Analyzed e-commerce sales data to identify patterns, evaluate business performance, and generate actionable business insights through exploratory data analysis.
 
 **Language:** Python  
 **Libraries:** Pandas, NumPy, Matplotlib
 
 [View Repository](https://github.com/ariful3551/Ecommerce-Orders-Analysis)
+
+### 🏠 House Prediction From Scratch
+**Status:** In Progress
+
+A hands-on Machine Learning project focused on building a house price prediction model from scratch using NumPy. The project covers exploratory data analysis, data preprocessing, feature analysis, and implementing machine learning algorithms without relying on machine learning libraries.
+
+**Language:** Python  
+**Libraries:** NumPy, Pandas, Matplotlib, Seaborn
+
+[View Repository](https://github.com/ariful3551/House-Prediction-From-Scratch)
 
 ### 🗄️ MySQL E-commerce Database
 **Status:** In Progress
@@ -55,6 +66,7 @@ Building a relational e-commerce database to practice database design, table rel
 [View Repository](https://github.com/ariful3551/MySQL-Ecommerce-Database)
 
 ### 🎓 Scholarship Applicant Evaluation System
+
 A Python application that evaluates and ranks scholarship applicants using a weighted scoring system.
 
 **Language:** Python  
@@ -63,6 +75,7 @@ A Python application that evaluates and ranks scholarship applicants using a wei
 [View Repository](https://github.com/ariful3551/Scholarship-Applicant-Evaluation-System)
 
 ### 🏦 Mini Banking System
+
 A Python project demonstrating basic banking operations and programming fundamentals.
 
 **Language:** Python
@@ -74,6 +87,8 @@ A Python project demonstrating basic banking operations and programming fundamen
 - SQL Fundamentals and Database Design
 - Data Visualization
 - Practical Data Analysis
+- Machine Learning Fundamentals
+- Implementing Machine Learning Algorithms from Scratch
 
 ## 📈 My Learning Approach
 
