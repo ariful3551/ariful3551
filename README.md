@@ -1,102 +1,45 @@
-# Hi 👋, I'm Ariful Islam
+<div align="center">
+  <h1>Hi 👋, I'm Ariful Islam</h1>
+  <h3>Aspiring Data Analyst | Data & Process Analysis | Exploring Applied AI</h3>
+  <p><b>Learn • Practice • Grow — Turning Data into Meaningful Insights</b></p>
+  <p>
+    🔗 <a href="https://linkedin.com"><b>LinkedIn Profile</b></a> • 
+    📧 <a href="mailto:ariful3551@gmail.com"><b>ariful3551@gmail.com</b></a> • 
+    🇩🇪 <b>Goal: IT Ausbildung in Germany</b>
+  </p>
+</div>
 
-### Python & Data Analysis Learner | Aspiring LLM Engineer
+---
 
-I'm building practical skills in Python, SQL, and Data Analysis through hands-on projects. I enjoy solving problems, exploring data, and developing a strong foundation in programming, database systems, and machine learning.
+### 👨‍💻 About Me
 
-## 🎯 Focus Areas
+- 🎓 **Education:** Final-Year Diploma in **Computer Science & Technology (CST)** student at *Kushtia Polytechnic Institute*.
+- 📊 **Primary Focus:** Building strong expertise in **Data Analysis, Data & Process Analysis, and Relational Databases (SQL/MySQL)**.
+- 🤖 **Future Vision:** Exploring **Applied AI & LLMs** to combine data analytics with intelligent automation.
+- 🇩🇪 **Career Goal:** Actively preparing towards **IT Ausbildung in Germany** (*Fachinformatiker für Daten- und Prozessanalyse*).
+- 💡 **Approach:** *Always learning, always building* — solving real-world problems through structured data, clean code, and practical projects.
 
-- Data Analysis and Data-Driven Problem Solving
-- SQL and Relational Database Design
-- Python Programming
-- Machine Learning and LLM Engineering
+---
 
-## 💻 Programming & Query Languages
+### 🎯 Core Focus Areas
 
-- **Python** — Programming Language
-- **SQL** — Query Language (MySQL)
+* **Data & Process Analysis:** Data cleaning, exploratory data analysis (EDA), business metrics, and process optimization.
+* **Database & Querying:** Relational database design, complex SQL queries, and data extraction using MySQL.
+* **Python for Data & Applied AI:** Scripting, data visualization, and foundational Applied AI / LLM workflows.
 
-## 🛠️ Technologies & Tools
+---
 
-- **Data Analysis:** NumPy, Pandas
-- **Data Visualization:** Matplotlib, Seaborn
-- **Database:** MySQL
-- **Development Tools:** Git, GitHub, VS Code
+### 🛠️ Technologies & Tools
 
-## 🚀 Projects
+| Category | Skills & Tools |
+| :--- | :--- |
+| **Programming & Querying** | `Python` • `SQL` • `MySQL` |
+| **Data Analysis & Visualization** | `Pandas` • `NumPy` • `Matplotlib` • `Seaborn` |
+| **Applied AI & Workflows** | `Applied AI` • `LLM Fundamentals` • `Prompt Engineering` |
+| **Development & Platforms** | `Git` • `GitHub` • `VS Code` • `Jupyter Notebook` |
 
-### 🪔 Diwali Sales Analysis
-**Status:** Completed
+---
 
-Analyzed Diwali sales data to explore customer purchasing patterns, product performance, and sales trends using exploratory data analysis.
-
-**Language:** Python  
-**Libraries:** Pandas, NumPy, Matplotlib
-
-[View Repository](https://github.com/ariful3551/diwali_sales_analysis)
-
-### 📊 E-commerce Orders Analysis
-**Status:** Completed
-
-Analyzed e-commerce sales data to identify patterns, evaluate business performance, and generate actionable business insights through exploratory data analysis.
-
-**Language:** Python  
-**Libraries:** Pandas, NumPy, Matplotlib
-
-[View Repository](https://github.com/ariful3551/Ecommerce-Orders-Analysis)
-
-### 🏠 House Prediction From Scratch
-**Status:** In Progress
-
-A hands-on Machine Learning project focused on building a house price prediction model from scratch using NumPy. The project covers exploratory data analysis, data preprocessing, feature analysis, and implementing machine learning algorithms without relying on machine learning libraries.
-
-**Language:** Python  
-**Libraries:** NumPy, Pandas, Matplotlib, Seaborn
-
-[View Repository](https://github.com/ariful3551/House-Prediction-From-Scratch)
-
-### 🗄️ MySQL E-commerce Database
-**Status:** In Progress
-
-Building a relational e-commerce database to practice database design, table relationships, and practical SQL queries.
-
-**Language:** SQL  
-**Database:** MySQL
-
-[View Repository](https://github.com/ariful3551/MySQL-Ecommerce-Database)
-
-### 🎓 Scholarship Applicant Evaluation System
-
-A Python application that evaluates and ranks scholarship applicants using a weighted scoring system.
-
-**Language:** Python  
-**Data Storage:** JSON
-
-[View Repository](https://github.com/ariful3551/Scholarship-Applicant-Evaluation-System)
-
-### 🏦 Mini Banking System
-
-A Python project demonstrating basic banking operations and programming fundamentals.
-
-**Language:** Python
-
-[View Repository](https://github.com/ariful3551/Mini-Banking-System)
-
-## 📚 Currently Learning
-
-- SQL Fundamentals and Database Design
-- Data Visualization
-- Practical Data Analysis
-- Machine Learning Fundamentals
-- Implementing Machine Learning Algorithms from Scratch
-
-## 📈 My Learning Approach
-
-**Learn → Understand → Code → Solve Problems → Work with Real Data → Explain**
-
-I believe in learning by building projects, documenting my work, and continuously improving through practice.
-
-## 🌐 Connect with Me
-
-- **GitHub:** [@ariful3551](https://github.com/ariful3551)
-- **Email:** ariful3551@gmail.com
+<div align="center">
+  <i>💬 Open to networking, data analytics collaborations, and IT Ausbildung opportunities in Germany!</i>
+</div>
