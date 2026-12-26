@@ -13,6 +13,7 @@
     <a href="#-about-me">About</a> •
     <a href="#-tech-stack">Tech Stack</a> •
     <a href="#-featured-projects">Projects</a> •
+    <a href="#-github-activity--contributions">Activity</a> •
     <a href="#-learning-journey">Learning Journey</a> •
     <a href="#-career-goal">Career Goal</a>
   </p>
@@ -84,6 +85,22 @@ My primary focus is **Data Analysis, SQL, Python, and Data & Process Analysis**.
 | [**E-commerce Orders Analysis**](https://github.com/ariful3551/Ecommerce-Orders-Analysis) | Data cleaning, discount-margin impact analysis, and business KPI exploration using 5,000+ orders. | ✅ Completed |
 | [**Diwali Sales Analysis**](https://github.com/ariful3551/diwali_sales_analysis) | Customer segmentation, revenue analysis, and marketing insights through exploratory data analysis. | ✅ Completed |
 | [**House Prediction From Scratch**](https://github.com/ariful3551/House-Prediction-From-Scratch) | Exploring regression algorithms, mathematical foundations, and feature engineering. | 🚧 Active |
+
+---
+
+### 📈 GitHub Activity & Contributions
+
+<div align="center">
+
+  <img src="https://streak-stats.demolab.com?user=ariful3551&theme=dark&hide_border=true" alt="GitHub Streak Stats" width="49%" />
+
+  <img src="https://github-readme-stats.vercel.app/api?username=ariful3551&show_icons=true&theme=tokyonight&hide_border=true&hide=contribs" alt="GitHub Stats" width="49%" />
+
+  <br/>
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ariful3551&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Activity Graph" width="100%" />
+
+</div>
 
 ---
 
