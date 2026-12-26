@@ -44,6 +44,18 @@
 
 ---
 
+### 🚀 Featured Projects
+
+| Project | Focus & Tech Stack | Status |
+| :--- | :--- | :--- |
+| [**Supply Chain Analytics**](https://github.com/ariful3551/Supply-Chain-Analytics) | End-to-end supply chain EDA, outlier detection, MySQL & ML (`Python`, `Pandas`, `MySQL`, `Scikit-learn`) | 🚧 Active |
+| [**E-commerce Orders Analysis**](https://github.com/ariful3551/Ecommerce-Orders-Analysis) | Data cleaning, discount-margin impact & KPI analysis on 5,000+ orders (`Python`, `Pandas`, `Seaborn`) | ✅ Completed |
+| [**Diwali Sales Analysis**](https://github.com/ariful3551/diwali_sales_analysis) | Customer segmentation, revenue concentration & marketing budget insights (`Python`, `Pandas`, `Matplotlib`) | ✅ Completed |
+| [**House Prediction From Scratch**](https://github.com/ariful3551/House-Prediction-From-Scratch) | Feature engineering & regression algorithms built from scratch (`Python`, `NumPy`, `Scikit-learn`) | 🚧 Active |
+
+
+---
+
 <div align="center">
   <i>💬 Open to networking, data analytics collaborations, and IT Ausbildung opportunities in Germany!</i>
 </div>
