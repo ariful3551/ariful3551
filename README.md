@@ -1,4 +1,8 @@
 <div align="center">
+  <img src="./banner.png" width="100%" alt="Banner" />
+</div>
+
+<div align="center">
   <h1>Hi 👋, I'm Ariful Islam</h1>
   <h3>Aspiring Data Analyst | Data & Process Analysis | Exploring Applied AI</h3>
   <p><b>Learn • Practice • Grow — Turning Data into Meaningful Insights</b></p>
